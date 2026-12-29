@@ -1,1 +1,1 @@
-Building Shumi (AI crypto research) and CoinRotator (crypto trend screener).
+Building [Shumi](https://shumi.ai) (AI crypto research) and [CoinRotator](https://coinrotator.app) (crypto trend screener).
